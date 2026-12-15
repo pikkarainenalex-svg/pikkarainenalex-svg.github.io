@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/script.js" defer></script>
+    <title>Избранное — NOVA MOTORS</title>
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="На главную страницу"><span class="brand-mark">NOVA<span> MOTORS</span></span></a>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="abautUs.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="accountAndKorzina">
+            <a href="korzina.html" class="icon-link" aria-label="Корзина"><img src="images/korzina.svg" alt="Корзина"></a>
+            <button type="button" class="login-button" id="open-modal">Войти в аккаунт</button>
+        </div>
+    </div>
+</header>
+    <main class="site-content">
+        <h1 class="page-title">Корзина</h1>
+        <section class="cart-panel">
+            <div class="cart-empty">
+                <img src="images/korzina.svg" alt="Корзина">
+                <h2>Пока нет избранных автомобилей</h2>
+                <p>Добавьте понравившиеся автомобили в избранное, чтобы вернуться к ним позже.</p>
+                <div class="cart-actions">
+                    <a class="btn" href="catalog.html">Перейти в каталог</a>
+                    <a class="login-button" href="index.html">На главную</a>
+                </div>
+            </div>
+            <div class="cart-summary">
+                <span>Итого</span>
+                <strong>0 </strong>
+            </div>
+        </section>
+    </main>
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="form-popup" id="myForm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form action="#" class="form-container" id="modal-form">
+      <button type="button" class="close-button" id="close-modal" aria-label="Закрыть окно">&times;</button>
+      <h1 id="modal-title">Вход в аккаунт</h1>
+      <label for="modal-email">Электронная почта</label>
+      <input id="modal-email" type="email" placeholder="Введите электронную почту" name="email" required>
+      <label for="modal-password">Пароль</label>
+      <input id="modal-password" type="password" placeholder="Введите пароль" name="psw" required>
+      <button type="submit" class="btn">Войти</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

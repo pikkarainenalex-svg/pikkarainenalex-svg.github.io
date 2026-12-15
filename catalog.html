@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-4.0.0.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+
+    <title>Каталог автомобилей — NOVA MOTORS</title>
+</head>
+<body>
+    <header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="На главную страницу"><span class="brand-mark">NOVA<span> MOTORS</span></span></a>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="abautUs.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="accountAndKorzina">
+            <a href="korzina.html" class="icon-link" aria-label="Корзина"><img src="images/korzina.svg  " alt="Корзина"></a>
+            <button type="button" class="login-button" id="open-modal">Войти в аккаунт</button>
+        </div>
+    </div>
+</header>
+    <main class="site-content">
+        <h1 class="page-title">Автомобили в наличии</h1>
+        <div class="layout-buttons" role="group" aria-label="Переключение вида каталога">
+            <button type="button" class="layout-button active" data-layout="grid" aria-pressed="true">Плитка</button>
+            <button type="button" class="layout-button" data-layout="table" aria-pressed="false">Список</button>
+        </div>
+        <section class="product-section" aria-label="Автомобили"><ul class="products"><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/bmw.svg" alt="BMW 5 Series"></figure>
+ <div class="product-main"><p class="car-brand">BMW</p><h3 class="product-name"><a href="#">BMW 5 Series</a></h3>
+ <p class="product-desc">530i M Sport · 2022 · 2.0 л · 249 л.с.</p><p class="product-price">5 490 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/audi.svg" alt="Audi A6"></figure>
+ <div class="product-main"><p class="car-brand">AUDI</p><h3 class="product-name"><a href="#">Audi A6</a></h3>
+ <p class="product-desc">45 TFSI quattro · 2023 · 2.0 л · 249 л.с.</p><p class="product-price">5 850 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/mercedes.svg" alt="Mercedes-Benz E-Класс"></figure>
+ <div class="product-main"><p class="car-brand">MERCEDES-BENZ</p><h3 class="product-name"><a href="#">Mercedes-Benz E-Класс</a></h3>
+ <p class="product-desc">E 200 4MATIC · 2022 · 2.0 л · 197 л.с.</p><p class="product-price">6 200 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/bmw.svg" alt="BMW X5"></figure>
+ <div class="product-main"><p class="car-brand">BMW</p><h3 class="product-name"><a href="#">BMW X5</a></h3>
+ <p class="product-desc">xDrive40i · 2021 · 3.0 л · 340 л.с.</p><p class="product-price">7 990 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/audi.svg" alt="Audi Q7"></figure>
+ <div class="product-main"><p class="car-brand">AUDI</p><h3 class="product-name"><a href="#">Audi Q7</a></h3>
+ <p class="product-desc">45 TDI quattro · 2022 · 3.0 л · 249 л.с.</p><p class="product-price">7 450 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li><li class="product-wrapper"><article class="product car-card">
+ <figure class="product-photo"><img src="images/mercedes.svg" alt="Mercedes-Benz GLC"></figure>
+ <div class="product-main"><p class="car-brand">MERCEDES-BENZ</p><h3 class="product-name"><a href="#">Mercedes-Benz GLC</a></h3>
+ <p class="product-desc">300 4MATIC · 2023 · 2.0 л · 258 л.с.</p><p class="product-price">6 790 000 ₽</p></div>
+ <div class="product-buttons-wrap"><div class="buttons"><button type="button" class="btn-cart">В избранное</button><button type="button" class="btn-buy">Оставить заявку</button></div></div>
+ </article></li></ul></section>
+    </main>
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="form-popup" id="myForm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form action="#" class="form-container" id="modal-form">
+      <button type="button" class="close-button" id="close-modal" aria-label="Закрыть окно">&times;</button>
+      <h1 id="modal-title">Вход в аккаунт</h1>
+      <label for="modal-email">Электронная почта</label>
+      <input id="modal-email" type="email" placeholder="Введите электронную почту" name="email" required>
+      <label for="modal-password">Пароль</label>
+      <input id="modal-password" type="password" placeholder="Введите пароль" name="psw" required>
+      <button type="submit" class="btn">Войти</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

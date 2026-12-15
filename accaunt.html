@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Вход в аккаунт</title>
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="На главную страницу"><img class="logo-img" src="logo/logo.png" alt="Логотип"></a>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="abautUs.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="accountAndKorzina">
+            <a href="korzina.html" class="icon-link" aria-label="Корзина"><img src="images/korzina.svg" alt="Корзина"></a>
+            <button type="button" class="login-button" id="open-modal">Войти в аккаунт</button>
+        </div>
+    </div>
+</header>
+    <main class="site-content"><p class="account-hint">Нажмите «Войти в аккаунт» в шапке сайта, чтобы открыть форму входа.</p></main>
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="form-popup" id="myForm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form action="#" class="form-container" id="modal-form">
+      <button type="button" class="close-button" id="close-modal" aria-label="Закрыть окно">&times;</button>
+      <h1 id="modal-title">Вход в аккаунт</h1>
+      <label for="modal-email">Электронная почта</label>
+      <input id="modal-email" type="email" placeholder="Введите электронную почту" name="email" required>
+      <label for="modal-password">Пароль</label>
+      <input id="modal-password" type="password" placeholder="Введите пароль" name="psw" required>
+      <button type="submit" class="btn">Войти</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

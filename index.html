@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/script.js" defer></script>
+    <title>NOVA MOTORS — автомобили премиум-класса</title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="На главную страницу"><span class="brand-mark">NOVA<span> MOTORS</span></span></a>
+            <nav class="main-nav" aria-label="Главное меню">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="abautUs.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="accountAndKorzina">
+                <a href="korzina.html" class="icon-link" aria-label="Корзина"><img src="images/korzina.svg" alt="Корзина"></a>
+                <button type="button" class="login-button" id="open-modal">Войти в аккаунт</button>
+                
+            </div>
+        </div>
+    </header>
+
+    <main class="site-content">
+        <p class="eyebrow">ПРЕМИАЛЬНЫЙ АВТОМОБИЛЬНЫЙ ДИЛЕР</p><h1 class="page-title">Автомобили, которые <span class="accent-text">вдохновляют.</span></h1>
+        <section class="about-hero">
+            <h2>Выберите свой следующий автомобиль</h2>
+            <p>Подбираем автомобили Audi, BMW и Mercedes-Benz для тех, кто ценит дизайн, технологии и удовольствие от вождения. Только выразительные модели, прозрачная информация и персональный подход к каждому клиенту.</p>
+        </section>
+
+        <h2 class="couple-examples-margin"> Актуальные предложения </h2>
+
+        <div class="slider">
+
+        
+            <div class="slides">
+                <div class="slide">
+                    <img src="images/bmw.svg">
+                    <div class="caption-slides caption-hero">
+                        <h2 class="rims"> 
+                            Audi — технологичность и стиль 
+                            <button type="button" class="catalog-slides-button" id="catalog-slides1">Смотреть</button> 
+                        </h2>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/audi.svg">
+                    <div class="caption-slides caption-hero">
+                        <h2 class="rims"> 
+                            BMW — динамика без компромиссов 
+                            <button type="button" class="catalog-slides-button" id="catalog-slides2">Смотреть</button> 
+                        </h2>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/mercedes.svg">
+                    <div class="caption-slides caption-hero">
+                        <h2 class="rims"> 
+                            Mercedes-Benz — комфорт нового уровня 
+                            <button type="button" class="catalog-slides-button" id="catalog-slides3">Смотреть</button> 
+                        </h2>
+                    </div>
+                </div>
+            </div>
+
+            
+            <button class="prev">&#10094;</button> 
+            <button class="next">&#10095;</button>
+
+        </div>
+    
+    </main>
+    
+    
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="form-popup" id="myForm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form action="#" class="form-container" id="modal-form">
+      <button type="button" class="close-button" id="close-modal" aria-label="Закрыть окно">&times;</button>
+      <h1 id="modal-title">Вход в аккаунт</h1>
+      <label for="modal-email">Электронная почта</label>
+      <input id="modal-email" type="email" placeholder="Введите электронную почту" name="email" required>
+      <label for="modal-password">Пароль</label>
+      <input id="modal-password" type="password" placeholder="Введите пароль" name="psw" required>
+      <button type="submit" class="btn">Войти</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
